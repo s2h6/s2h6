@@ -1,13 +1,16 @@
-# 👋
+<div align="center">
 
-💻 Web Developer & Designer
+  # 👋 Shaker
 
-### 🛠️ Skills
+  ### 💻 Web Developer & Designer
 
-* 🌐 Website Designer
-* 💻 Web Developer
-* 🎨 UI Design
+  ⚡ **Code. Create. Repeat.**
 
----
+  </div>
 
-⚡ **Code. Create. Repeat.**
+  ---
+
+  ## 🛠 Skills
+
+  | 🌐 Website Designer | 💻 Web Developer | 🎨 UI Design |
+  | :---: | :---: | :---: |
